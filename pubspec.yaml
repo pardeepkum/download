@@ -1,6 +1,6 @@
 name: fast_download_manager
-description: "A new Flutter package project."
-version: 0.0.1
+description: "Lightweight Flutter file downloader with progress tracking support."
+version: 1.0.0
 homepage: https://github.com/pardeepkum/download
 repository: https://github.com/pardeepkum/download
 issue_tracker: https://github.com/pardeepkum/download/issues
