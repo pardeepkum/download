@@ -5,6 +5,12 @@ homepage: https://github.com/pardeepkum/download
 repository: https://github.com/pardeepkum/download
 issue_tracker: https://github.com/pardeepkum/download/issues
 
+topics:
+  - download
+  - downloader
+  - file
+  - flutter
+
 environment:
   sdk: ">=3.0.0 <4.0.0"
   flutter: ">=3.10.0"
