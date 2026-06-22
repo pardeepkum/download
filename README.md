@@ -1,39 +1,47 @@
-<!--
-This README describes the package. If you publish this package to pub.dev,
-this README's contents appear on the landing page for your package.
+# Fast Download Manager
 
-For information about how to write a good package README, see the guide for
-[writing package pages](https://dart.dev/tools/pub/writing-package-pages).
-
-For general information about developing packages, see the Dart guide for
-[creating packages](https://dart.dev/guides/libraries/create-packages)
-and the Flutter guide for
-[developing packages and plugins](https://flutter.dev/to/develop-packages).
--->
-
-TODO: Put a short description of the package here that helps potential users
-know whether this package might be useful for them.
+A lightweight Flutter package for downloading files with real-time progress tracking.
 
 ## Features
 
-TODO: List what your package can do. Maybe include images, gifs, or videos.
+* Download files from URL
+* Real-time download progress
+* Simple and easy-to-use API
+* Null Safety support
+* Flutter compatible
 
-## Getting started
+## Installation
 
-TODO: List prerequisites and provide or point to information on how to
-start using the package.
+Add this to your `pubspec.yaml`:
+
+yaml
+dependencies:
+  fast_download_manager: ^1.0.0
+
 
 ## Usage
 
-TODO: Include short and useful examples for package users. Add longer examples
-to `/example` folder.
+dart
+import 'package:fast_download_manager/fast_download_manager.dart';
 
-```dart
-const like = 'sample';
-```
+await FastDownloader.download(
+  url: 'https://example.com/file.pdf',
+  savePath: '/storage/emulated/0/Download/file.pdf',
+  onProgress: (progress) {
+    print('${(progress * 100).toStringAsFixed(0)}%');
+  },
+);
 
-## Additional information
 
-TODO: Tell users more about the package: where to find more information, how to
-contribute to the package, how to file issues, what response they can expect
-from the package authors, and more.
+## Example
+
+dart
+await FastDownloader.download(
+  url: fileUrl,
+  savePath: filePath,
+);
+
+
+## License
+
+MIT License
