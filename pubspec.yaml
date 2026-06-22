@@ -19,7 +19,7 @@ dependencies:
   flutter:
     sdk: flutter
   dio: ^5.9.0
-  path_provider:
+
 
 
 dev_dependencies:
