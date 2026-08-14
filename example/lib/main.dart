@@ -66,11 +66,10 @@ class _DownloadScreenState extends State<DownloadScreen> {
     try {
       final file = await FastDownloader.download(
         url:
-        'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf',
+            'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf',
         savePath: '${dir.path}/sample.pdf',
         retryCount: 3,
         retryDelay: const Duration(seconds: 2),
-
         onStart: (id) {
           if (!mounted) return;
 
@@ -79,7 +78,6 @@ class _DownloadScreenState extends State<DownloadScreen> {
             status = 'Downloading...';
           });
         },
-
         onProgress: (value) {
           if (!mounted) return;
 
@@ -88,12 +86,10 @@ class _DownloadScreenState extends State<DownloadScreen> {
             speed = value.speed;
             speedText = value.speedFormatted;
 
-            status =
-            '${value.receivedFormatted} / '
+            status = '${value.receivedFormatted} / '
                 '${value.totalFormatted}';
           });
         },
-
         onStatus: (value) {
           if (!mounted) return;
 
@@ -101,7 +97,6 @@ class _DownloadScreenState extends State<DownloadScreen> {
             status = _statusText(value);
           });
         },
-
         onComplete: (file) {
           if (!mounted) return;
 
@@ -110,7 +105,6 @@ class _DownloadScreenState extends State<DownloadScreen> {
             isCompleted = true;
           });
         },
-
         onError: (error) {
           if (!mounted) return;
 
